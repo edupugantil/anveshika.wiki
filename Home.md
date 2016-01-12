@@ -13,5 +13,7 @@ python manage.py runserver
 
 Open local host, by default it is 127.0.0.1:8000
 
+![Login Page](https://github.com/edupugantil/anveshika/blob/master/login.PNG)
+
 
 
